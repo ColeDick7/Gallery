@@ -1,0 +1,69 @@
+{
+  "overview": "Birds of the Midwest region",
+  "birds": [
+    {
+      "common": "American Robin",
+      "scientific": "Turdus migratorius",
+      "size": "9-11\"",
+      "nesting": "Cup",
+      "food": "insects,fruit,berries,earthworms",
+      "img": "/Birdimages/Robin.jpg"
+    },
+    {
+      "common": "Northern Cardinal",
+      "scientific": "Cardinalis cardinalis",
+      "size": "8-9\"",
+      "nesting": "Cup",
+      "food": "seeds,insects,fruit",
+      "img": "/Birdimages/NorthernCardinal.jpg"
+    },
+    {
+      "common": "House Sparrow",
+      "scientific": "Passer domesticus",
+      "size": "6\"",
+      "nesting": "Cavity",
+      "food": "seeds,insects,fruit",
+      "img": "/Birdimages/MaleHouseSparrow.jpg"
+    },
+    {
+      "common": "European Starling",
+      "scientific": "Sturnis vulgaris",
+      "size": "7.5\"",
+      "nesting": "Cavity",
+      "food": "seeds,insects,fruit",
+      "img": "/Birdimages/EuropeanStarling.jpg"
+    },
+    {
+      "common": "Dark-eyed Junco",
+      "scientific": "Junco hyenalis",
+      "size": "5.5\"",
+      "nesting": "Cup",
+      "food": "seeds,insects",
+      "img": "/Birdimages/DarkEyedJunco.jpg"
+    },
+    {
+      "common": "Mourning Dove",
+      "scientific": "Zenaida macroura",
+      "size": "12\"",
+      "nesting": "Platform",
+      "food": "seeds",
+      "img": "/Birdimages/Mourning_Dove_Daniel_Lee_Brown_SAC_CO_2012-05-27.webp"
+    },
+    {
+      "common": "Rock Pidgeon",
+      "scientific": "Columba livia",
+      "size": "13\"",
+      "nesting": "Platform",
+      "food": "seeds",
+      "img": "/Birdimages/RockPidgeon.jpg"
+    },
+    {
+      "common": "Ring-Billed Gull",
+      "scientific": "Larus Delawarensis",
+      "size": "18-20\"",
+      "nesting": "Ground",
+      "food": "Insects, Fish",
+      "img": "/Birdimages/RingBilledGull.jpg"
+    }
+  ]
+}
